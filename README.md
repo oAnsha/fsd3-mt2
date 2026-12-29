@@ -4,6 +4,21 @@
 
 A full-stack university portal built with React, Vite, Express.js, Node.js, and MongoDB (Mongoose) for reporting, browsing, searching, filtering, and managing lost and found items on campus. It also includes a separate **Student Registration REST API** module backed by MongoDB.
 
+## Live Deployment
+
+| Resource | URL |
+| --- | --- |
+| **Live Frontend (Render Static Site)** | https://fsd3-mt2-qc4e.onrender.com |
+| **Live Backend (Render Web Service)** | https://campus-lost-found-backend-e3c1.onrender.com |
+| **Health Check API** | https://campus-lost-found-backend-e3c1.onrender.com/api/health |
+| **Dashboard API** | https://campus-lost-found-backend-e3c1.onrender.com/api/dashboard |
+| **GitHub Repository** | https://github.com/oAnsha/fsd3-mt2 |
+
+**Student Name:** Ansh Ojha  
+**Roll Number:** 250320100225
+
+> *Note: Render's free backend instance may take ~20–40 seconds to wake up on the first request after inactivity.*
+
 ---
 
 ## Features
@@ -14,7 +29,7 @@ A full-stack university portal built with React, Vite, Express.js, Node.js, and 
 - **Item Details & Status Management** – Shows full report details, reporter contact information, timestamps, and status update controls (`Open`, `Claimed`, `Returned`) persisted via `PUT /api/items/:id`.
 - **Safe Deletion** – Confirmation modal on both Browse Items and Item Details pages calling `DELETE /api/items/:id`.
 - **Student Registration REST API** – Independent CRUD API module (`/api/students`) with validation and duplicate roll number / email prevention.
-- **Consistent Footer** – Displays student name and roll number placeholder on every page.
+- **Consistent Footer** – Displays student name (`Ansh Ojha`) and roll number (`250320100225`) on every page.
 - **Deployment Ready** – Configured for separate Render Web Service (backend) and Render Static Site (frontend) deployment with SPA rewrite rules (`frontend/public/_redirects` and `render.yaml`).
 
 ---
